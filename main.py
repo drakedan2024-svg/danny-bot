@@ -2,7 +2,7 @@ import requests
 from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = 8804979051:AAFBx1aQVXztGJz01bSM6KhT5nz_LHd_kBU
+TOKEN = "8804979051:AAFBx1aQVXztGJz01bSM6KhT5nz_LHd_kBU"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Yo! I'm Danny's AI. I'm online even when Danny is offline. Send me a song name or ask me anything. Type /song <song name> to search song.")
